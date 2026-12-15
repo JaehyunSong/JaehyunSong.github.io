@@ -14,7 +14,6 @@ toc-depth: 5
 
 ### Work in Progress
 
-1. **[R&R]** Subjective Prejudice and the Countervailing Power of Empathy: Evidence from Japan (w/ Sho Akahoshi, Daisuke Madokoro, and Azusa Uji)
 1. Trump 2.0 and Public Support for Bilateral Foreign Aid. (w/ Azusa Uji, [Aseem Prakash](http://aseemprakash.net/), and [Nives Dolšak](http://faculty.washington.edu/nives/))
 1. The Latino Nonvoter: Evidence from Chicago and Miami. (w/ Yuriko Takahashi and [Takeshi Iida](https://tiida.doshisha.ac.jp/))
 1. Where should I go? A Conjoint Analysis of Labor Emigration Preferences in Vietnam and the Philippines (w/ Azusa Uji, [Aseem Prakash](http://aseemprakash.net/), and [Nives Dolšak](http://faculty.washington.edu/nives/))
@@ -39,10 +38,15 @@ toc-depth: 5
 
 ### Articles
 
+##### 2027
+
+(@) Uji, Azusa, Jaehyun Song, Sho Akahoshi, and Daisuke Madokoro. *(forthcoming)*. "Subjective Prejudice and the Countervailing Power of Empathy: Evidence from Japan." *Journal of International Migration and Integration*.
+(@) 磯崎典世・SONG JAEHYUN. 2027. 「韓国における格差認識・感情的分極化と投票参加」『日本比較政治学会年報』28: 131-163.
+
 ##### 2026
 
-(@) 磯崎典世・SONG JAEHYUN. *(forthcoming)*. 「韓国における格差認識・感情的分極化と投票参加」『日本比較政治学会年報』28: ページ未定.
-(@) Song, Jaehyun and Yujin Woo. *(forthcoming)*. "Public Perception toward Migrants: Impact of Multicultural Policies in Japan and South Korea." *International Political Science Review.*
+(@) Song, Jaehyun and Yujin Woo. 2026. "Public Perception toward Migrants: Impact of Multicultural Policies in Japan and South Korea." *International Political Science Review.*
+<div class="jay_btn">[Full-text](https://doi.org/10.1177/01925121261496496)</div>
 (@) Uji, Azusa, Jaehyun Song, and Fusanori Iwasaki. 2026. "Chapter 7. Consumers’ Attitudes Towards Extended Producer Responsibility Policies: Evidence from Survey Experiments in Indonesia, Malaysia, the Philippines, Thailand, and Viet Nam," *Extended Producer Responsibility in ASEAN: Policy Design, Stakeholder Dynamics, and Consumer Perspectives*, 157-177.
 <div class="jay_btn">[Full-text](https://www.eria.org/publications/extended-producer-responsibility-in-asean--policy-design--stakeholder-dynamics--and-consumer-perspectives)</div>
 
